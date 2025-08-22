@@ -1,0 +1,6 @@
+[submodule "open_manipulator"]
+	path = open_manipulator
+	url = https://github.com/yourusername/open_manipulator.git
+[submodule "realsense-ros"]
+	path = realsense-ros
+	url = https://github.com/umdeukgyun/realsense-ros.git
